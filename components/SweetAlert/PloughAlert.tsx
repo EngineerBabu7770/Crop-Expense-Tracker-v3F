@@ -25,7 +25,7 @@ function Alert({closeButton,plough,setPlough,p}:Props){
     const deleteEntry = (id:string) => {
         setDeleting(true);
 
-        setPlough([...plough.filter((d) => d._id != id)])
+        setPlough([...plough.filter((d:any) => d._id != id)])
           
     fetch('/api/plou',{
         method:'DELETE',

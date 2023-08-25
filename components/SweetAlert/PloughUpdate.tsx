@@ -26,7 +26,7 @@ export default function Update({closeButton,prevData}:Props){
     const updateData = async() => {
         if(!data?.amount || !data?.date) console.log('some is empty')
         
-        setData((prev) => ({...prev, updating:true}));
+        setData((prev:any) => ({...prev, updating:true}));
         fetch('/api/plou',{
             method: 'PUT',
             headers: {
